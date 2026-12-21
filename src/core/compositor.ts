@@ -386,6 +386,6 @@ export function activeVideoClips(project: Project, frame: number): Clip[] {
   return out;
 }
 
-export function clipVisibleAt(project: Project, clip: Clip, frame: number): boolean {
+export function clipVisibleAt(clip: Clip, frame: number): boolean {
   return frame >= clip.start && frame < clipEnd(clip);
 }
