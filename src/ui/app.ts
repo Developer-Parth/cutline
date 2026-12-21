@@ -316,8 +316,8 @@ export class App {
         return null;
       }
     };
-    const first = await load('/demo/city.mp4', 'city.mp4');
-    const second = await load('/demo/bars.mp4', 'bars.mp4');
+    const first = await load(new URL('demo/city.mp4', location.href).href, 'city.mp4');
+    const second = await load(new URL('demo/bars.mp4', location.href).href, 'bars.mp4');
     this.refreshBin();
     if (!first || !second) return;
     const videoTrack = this.project.tracks.find((t) => t.name === 'Video 1');
